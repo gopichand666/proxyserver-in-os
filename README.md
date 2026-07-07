@@ -20,7 +20,6 @@ The server is capable of handling multiple clients simultaneously using threads.
 
 ---
 
----
 
 ## Requirements
 
